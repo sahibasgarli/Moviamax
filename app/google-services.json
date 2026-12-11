@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1034143052983",
+    "project_id": "moviamax-1058e",
+    "storage_bucket": "moviamax-1058e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034143052983:android:7032ecb96ce2df6b7bc932",
+        "android_client_info": {
+          "package_name": "com.education.moviamax"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp8P24iRiIseutgcyu1Ca318trCtprY8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
